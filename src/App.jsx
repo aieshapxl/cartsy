@@ -1,9 +1,20 @@
-import React from 'react'
+import React from "react";
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+import AppRoute from "./routes/AppRoute";
 
 const App = () => {
   return (
-    <div>App</div>
-  )
-}
+    <div className="min-h-screen flex flex-col">
+      <Navbar />
 
-export default App
+      <main className="flex-1">
+        <AppRoute />
+      </main>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default App;
